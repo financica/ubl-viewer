@@ -16,26 +16,26 @@
 	},
 	"dependencies": {
 		"@financica/react-ubl-renderer": "^0.2.0",
-		"@financica/ubl": "^0.6.0",
+		"@financica/ubl": "^0.8.0",
 		"@tauri-apps/api": "^2",
 		"@tauri-apps/plugin-dialog": "^2",
 		"@tauri-apps/plugin-fs": "^2",
-		"react": "^19.1.0",
-		"react-dom": "^19.1.0"
+		"react": "^19.2.7",
+		"react-dom": "^19.2.7"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^1.9.4",
 		"@tauri-apps/cli": "^2",
-		"@testing-library/jest-dom": "^6.6.3",
-		"@testing-library/react": "^16.1.0",
-		"@types/node": "^22",
-		"@types/react": "^19.1.8",
-		"@types/react-dom": "^19.1.6",
-		"@vitejs/plugin-react": "^4.6.0",
-		"jsdom": "^25.0.1",
-		"typescript": "~5.8.3",
-		"vite": "^7.0.4",
-		"vitest": "^2.1.8"
+		"@testing-library/jest-dom": "^6.9.1",
+		"@testing-library/react": "^16.3.2",
+		"@types/node": "^26",
+		"@types/react": "^19.2.17",
+		"@types/react-dom": "^19.2.3",
+		"@vitejs/plugin-react": "^6.0.3",
+		"jsdom": "^29.1.1",
+		"typescript": "~7.0.2",
+		"vite": "^8.1.4",
+		"vitest": "^4.1.10"
 	},
 	"trustedDependencies": ["@biomejs/biome"]
 }
