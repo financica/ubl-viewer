@@ -286,6 +286,18 @@ body {
 	min-height: 100%;
 }
 
+/* The renderer draws no card and inherits our ink; the page frame is ours. */
+.invoice-scroll > .ubl-invoice {
+	max-width: 1000px;
+	margin-inline: auto;
+	padding: clamp(20px, 4vw, 40px);
+	background: var(--surface);
+	color: var(--ink);
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	box-shadow: var(--shadow);
+}
+
 /* ---- States (empty / error / loading) -------------------------------- */
 .state {
 	max-width: 560px;
@@ -663,10 +675,11 @@ body {
 	.invoice-scroll {
 		zoom: 1 !important;
 	}
-	.ubl-invoice {
+	.invoice-scroll > .ubl-invoice {
 		box-shadow: none !important;
 		border: 0 !important;
 		max-width: none !important;
+		padding: 0 !important;
 		background: #fff !important;
 		color: #000 !important;
 	}
